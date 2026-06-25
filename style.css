@@ -1,0 +1,155 @@
+/* Google Font Alternative */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg,hsl(141, 100%, 71%),#6c5ce7,#002dce);
+    min-height:100vh;
+    padding:40px;
+}
+
+/* Main Heading */
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+    font-size:40px;
+    text-shadow:3px 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Form Container */
+form{
+    width:80%;
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* Labels */
+label{
+    display:block;
+    font-weight:bold;
+    color:#2e2d36;
+    margin-bottom:8px;
+    margin-top:10px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select{
+    width:100%;
+    padding:12px;
+    border:2px solid #dfe6e9;
+    border-radius:10px;
+    margin-bottom:15px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+/* Focus Effect */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+select:focus{
+    border-color:#e7af5c;
+    box-shadow:0 0 10px rgba(108,92,231,0.4);
+    outline:none;
+}
+
+/* Section Titles */
+h3{
+    background:#6c5ce7;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+    margin-top:20px;
+    margin-bottom:15px;
+}
+
+/* Radio Buttons */
+input[type="radio"]{
+    margin-right:8px;
+    margin-top:10px;
+}
+
+input[type="checkbox"]{
+    margin-right:8px;
+    margin-top:10px;
+}
+
+/* Submit Button */
+input[type="submit"]{
+    width:100%;
+    background:linear-gradient(135deg,#00cec9,#0984e3);
+    color:white;
+    border:none;
+    padding:15px;
+    font-size:18px;
+    font-weight:bold;
+    border-radius:10px;
+    cursor:pointer;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+input[type="submit"]:hover{
+    background:linear-gradient(135deg,#0984e3,#6c5ce7);
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Checkbox and Radio Text */
+body{
+    line-height:1.8;
+}
+
+/* Card Effect */
+form:hover{
+    transform:scale(1.01);
+    transition:0.3s;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    form{
+        width:100%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+}
+.nav-menu{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    background:#4CAF50;
+    color:white;
+    padding:12px 20px;
+    margin:5px;
+    border-radius:8px;
+    font-weight:bold;
+    display:inline-block;
+}
+
+.nav-menu a:hover{
+    background:#2E7D32;
+}

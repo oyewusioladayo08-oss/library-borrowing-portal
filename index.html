@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Book Borrowing Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Library Book Borrowing Portal</h1>
+    <div class="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="search.php">Search</a>
+    <a href="update.php">Update</a>
+    <a href="delete.php">Delete</a>
+</div>
+
+<br><br>
+
+    <form action="borrow.php" method="post">
+         
+        <label>Student Full Name</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label>Matric Number</label><br>
+        <input type="text" name="matric"><br><br>
+
+        <label>Department</label><br>
+        <input type="text" name="department"><br><br>
+
+        <label>Level</label><br>
+        <input type="text" name="level"><br><br>
+        
+        <label>Email</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Phone Number</label><br>
+        <input type="text" name="phone"><br><br>
+
+        <label>Book Title</label><br>
+        <input type="text" name="booktitle"><br>
+
+        <label>Book Code</label><br>
+        <input type="text" name="bookcode"><br><br>
+
+        <label>Book Category</label><br>
+        <select name="bookcategory">
+            <option>Programming</option>
+            <option>Cybersecurity</option>
+            <option>Database Systems</option>
+            <option>Network</option>
+            <option>Artificial Intelligence</option>
+            <option>General Studies</option>
+        </select><br><br>
+
+            <label>Borrow Duration</label><br>
+        <input type="number" name="borrowduration"><br><br>
+           
+                 <h3>Preffered Pickup Mode</h3>
+               <input type="radio" name="pickupmode" value="Physical Pickup">
+                     
+               Physical Pickup<br>
+                      <input type="radio" name="pickupmode" value="Department 
+                      delivery">
+               Department Delivery<br>
+                      <input type="radio" name="pickupmode" value="Library Desk Collection">
+               Library Desk Collection<br>
+
+                 <h3>Library Services Needed</h3>
+
+     <input type="checkbox" name="Services[]" value="Reading Space"> Reading Space <br>
+     <input type="checkbox" name="Services[]" value="Book reservation"> Book Reservation <br> 
+     <input type="checkbox" name="Services[]" value="Photocopy Support"> Photocopy Support <br>
+     <input type="checkbox" name="Services[]" value="Research Assistance"> Research Assistance<br>
+     <input type="checkbox" name="Services[]" value="Past Question Access"> Past Question Access<br>
+     <input type="checkbox" name="Services[]" value="Digital Material Access"> Digital Material Access<br>
+     <input type="checkbox" name="Services[]" value="Group Reading Room"> Group Reading Room<br><br>
+       <br><Br>
+        
+        <input type="submit" value="submit Request">
+            
+                           
+                        
+             
+    </form>
+</body>
+</html>
